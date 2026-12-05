@@ -114,7 +114,11 @@ Download driver [CH340.exe](https://www.wch-ic.com/downloads/CH341SER_EXE.html) 
 - Instructions [RU](MTL-1_manual_04.2026.pdf)
 
 ## Firmware
+- Web flasher [meshcore.spb.ru](https://meshcore.spb.ru/flasher/#/mtl-1)
+
 - MeshCore SPB [Experimental firmware](https://meshcore.spb.ru/wiki/experiment)
+
+- The software was developed by [AleXXX](https://github.com/alexxxst/) [MTL-1](https://github.com/alexxxst/MeshCore/tree/main/variants/mtl_1)
 
 
 ### MeshCore SPB
